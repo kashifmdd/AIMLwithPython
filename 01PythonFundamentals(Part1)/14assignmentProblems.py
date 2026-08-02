@@ -60,11 +60,59 @@
 
 # Q6. Write a program to swap values of two numbers entered by the user.
 
-a = int(input("Enter first Numver: "))
-b = int(input("Enter 2nd number: "))
+# a = int(input("Enter first Numver: "))
+# b = int(input("Enter 2nd number: "))
 
-a = a + b
-b = a - b
-a = b - a
+# a = a + b
+# b = a - b
+# a = b - a
 
-print(a, b)
+# print(a, b)
+
+#-----------------------------------------------------------------------------------------
+
+# Q7. Ask the user for a temperature in Celsius (string input). Convert it to flat, then calculate and print temperature in Fahrenheit.
+# Conversion formula: FahrenheitTemp = (C * (9/5)) + 32.
+
+# c = input("Enter Celsius: ")
+# intCelsius = int(c)
+
+# ft = (intCelsius * (9/5)) + 32
+# print("Fahrenheite Temp: ", ft)
+
+#-----------------------------------------------------------------------------------------
+
+# Q8. Take the radius(r) as user input and print the area.
+# Use the formula: Area = PI*r2 (PI=3.14)
+
+# PI = 3.14
+# r = int(input("Enter Radius: "))
+# Area = PI*r*r
+
+# print("Area: ", Area)
+
+#-----------------------------------------------------------------------------------------
+
+# Q9. Ask the user for: Principal(P), Rate(R), Time(T). Convert all to float and compute simple interest: 
+# SI = (P*R*T)/100
+
+# P = float(input("Enter Principl: "))
+# R = float(input("Enter Rate: "))
+# T = float(input("Enter Time"))
+
+# SI = (P*R*T)/100
+
+# print("Simple interest: ", SI)
+
+#-----------------------------------------------------------------------------------------
+
+# Q10. Take a decimal number as input (like 45.78) and output its:
+# integer part - 45
+# fractional part - .78
+
+d = float(input("Enter a decimal number: "))
+integer_part = int(d)
+fractional_part = d - integer_part
+
+print("Integer part:", integer_part)
+print("Fractional part:", fractional_part)
