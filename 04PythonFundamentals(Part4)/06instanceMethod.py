@@ -1,0 +1,1 @@
+# Instance Methods - Methods that are defined inside a class and are called on instances of that class.
